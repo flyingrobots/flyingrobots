@@ -20,15 +20,15 @@ Humans and AI can then collaborate without either taking the other on faith, and
 
 | Layer | Project | What it does |
 | :--- | :--- | :--- |
-| **Language & Contracts** | **Ambyte** | Bounded, deterministic language with static authority, footprint, and budget verification. |
-| | **Wesley** | GraphQL SDL semantic contract compiler generating TypeScript, Rust, SQL, and runtime manifests from one source of truth. |
-| **Runtimes & Protocols** | **Echo** | Deterministic Rust WARP graph-rewrite runtime with 0-ULP determinism and holographic replay. |
-| | **Continuum** | Shared protocol and contract layer for distributed causal computation across heterogeneous runtimes. |
-| | **Parley-vous** | Agent-first JSONL CLI protocol for durable execution receipts, invocation fingerprints, and bounded reader queries. |
-| **Git-Native & Dev Tools** | **git-warp** | Causal graph database and provenance tooling living directly in Git plumbing (`@git-stunts`). |
-| | **Graft** | Tree-sitter AST context governor and structural memory for coding agents. |
-| | **Taskalisk** | Deterministic compiler turning GitHub issue frontmatter into a transitively reduced dependency DAG with Parley receipts. |
-| | **Bijou** / **Geordi** | Zero-allocation TypeScript TUI toolkit and deterministic GPU scene IR. |
+| **Language & Contracts** | [**Ambyte**](https://github.com/ambyte-lang/ambyte) | Bounded, deterministic language with static authority, footprint, and budget verification. |
+| | [**Wesley**](https://github.com/flyingrobots/wesley) | GraphQL SDL semantic contract compiler generating TypeScript, Rust, SQL, and runtime manifests from one source of truth. |
+| **Runtimes & Protocols** | [**Echo**](https://github.com/flyingrobots/echo) | Deterministic Rust WARP graph-rewrite runtime with 0-ULP determinism and holographic replay. |
+| | [**Continuum**](https://github.com/flyingrobots/continuum) | Shared protocol and contract layer for distributed causal computation across heterogeneous runtimes. |
+| | [**Parley-vous**](https://github.com/flyingrobots/parley-vous) | Agent-first JSONL CLI protocol for durable execution receipts, invocation fingerprints, and bounded reader queries. |
+| **Git-Native & Dev Tools** | [**git-warp**](https://github.com/git-stunts/git-warp) | Causal graph database and provenance tooling living directly in Git plumbing (`@git-stunts`). |
+| | [**Graft**](https://github.com/flyingrobots/graft) | Tree-sitter AST context governor and structural memory for coding agents. |
+| | [**Taskalisk**](https://github.com/flyingrobots/taskalisk) | Deterministic compiler turning GitHub issue frontmatter into a transitively reduced dependency DAG with Parley receipts. |
+| | [**Bijou**](https://github.com/flyingrobots/bijou) / [**Geordi**](https://github.com/flyingrobots/geordi) | Zero-allocation TypeScript TUI toolkit and deterministic GPU scene IR. |
 
 ---
 
