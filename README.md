@@ -1,18 +1,16 @@
 # History over state.
 
-Most software is built on mutable state, chiefly concerned with what is true now. But state is not the fundamental primitive of computation. Change is.
+Most software is built on mutable state, concerned only with what is true now. But state isn't the fundamental primitive of computation. The transition between states is.
 
-History preserves what happened; witnessed intent and causal relationships help explain why. State is a projection of that history. With an executable model, we can replay what happened, examine what made a transition possible, and explore what could have happened instead.
+Treat transitions as the real primitive, and state becomes a projection of what happened. Record more than the diff: who caused it, under what authority, and why. Make the model executable and deterministic. Now you can replay what happened, inspect what made each step possible, and explore what could have happened instead.
 
-FlyingRobots is where I explore the foundations of computation through independent research and open-source engineering. These projects are what happens when you treat the transition between states as the real thing.
+FlyingRobots is where I explore these foundations through independent research and open-source engineering. Every language, runtime, protocol, and tool I build follows three principles:
 
-I build languages, runtimes, protocols, and tools that embody my philosophy of computing:
+Transitions are the primitive; an immutable history is their record, and state is a projection of it.
+Computation is explicitly authorized and bounded, executed deterministically within its ambit.
+Every transition is witnessed and leaves machine-verifiable evidence.
 
-- History is fundamental, and state is derived from that history.
-- Computation is explicitly authorized and bounded. Execution is deterministic within that ambit.
-- Transitions are witnessed and leave verifiable evidence.
-
-These principles are foundational to a future in which humans and AI can build, explore, and collaborate without surrendering agency, sovereignty, or trust.
+Computation should be honest and accountable, and this matters more as AI takes on real work. When every action is authorized, bounded, and witnessed in reproducible execution, it becomes verifiable. Humans and AI can then collaborate without either taking the other on faith, and without surrendering sovereignty or agency.
 
 ---
 
