@@ -1,16 +1,20 @@
 # History over state.
 
-Most software is built on mutable state, concerned only with what is true now. But state isn't the fundamental primitive of computation. The transition between states is.
+# History over state.
 
-Treat transitions as the real primitive, and state becomes a projection of what happened. Record more than the diff: who caused it, under what authority, and why. Make the model executable and deterministic. Now you can replay what happened, inspect what made each step possible, and explore what could have happened instead.
+Most software is built on mutable state, chiefly concerned with what is true now. But state isn't the fundamental primitive of computation. The transition between states is.
 
-FlyingRobots is where I explore these foundations through independent research and open-source engineering. Every language, runtime, protocol, and tool I build follows three principles:
+Treat transitions as the fundamental primitive, and state becomes a projection of what happened. Record more than the diff: who caused it, under what authority, and why. Make the computational model executable and deterministic. Now you can replay what happened, inspect what made each step possible, and explore what could have happened instead.
 
-Transitions are the primitive; an immutable history is their record, and state is a projection of it.
-Computation is explicitly authorized and bounded, executed deterministically within its ambit.
-Every transition is witnessed and leaves machine-verifiable evidence.
+FlyingRobots is where I explore these foundations through independent research and open-source engineering. My work is grounded in three principles:
 
-Computation should be honest and accountable, and this matters more as AI takes on real work. When every action is authorized, bounded, and witnessed in reproducible execution, it becomes verifiable. Humans and AI can then collaborate without either taking the other on faith, and without surrendering sovereignty or agency.
+- Transitions are fundamental. History is their immutable record, and state is a projection of that history.
+- Computation is explicitly authorized and bounded, and execution is deterministic within its ambit.
+- Every transition is witnessed and leaves machine-verifiable evidence.
+
+Computation should be honest and accountable. This matters more than ever as AI takes on real work. When actions are explicitly authorized, bounded, and witnessed through reproducible execution, their consequences can be independently verified.
+
+Humans and AI can then collaborate without either taking the other on faith, and without surrendering sovereignty or agency.
 
 ---
 
