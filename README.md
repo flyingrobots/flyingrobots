@@ -30,6 +30,19 @@ Humans and AI can then collaborate without either taking the other on faith, and
 | | [**Taskalisk**](https://github.com/flyingrobots/taskalisk) | Deterministic compiler turning GitHub issue frontmatter into a transitively reduced dependency DAG with Parley receipts. |
 | | [**Bijou**](https://github.com/flyingrobots/bijou) / [**Geordi**](https://github.com/flyingrobots/geordi) | Zero-allocation TypeScript TUI toolkit and deterministic GPU scene IR. |
 
+## Research
+
+Formalizing deterministic replay, provenance sovereignty, and observer-relative state over immutable causal history:
+* **AIΩN Foundations Series** (Papers I–VII)
+* **Observer Geometry Series** (Papers I–III)
+
+Published on Zenodo · [flyingrobots.dev](https://flyingrobots.dev)
+
+---
+
+<details>
+  <summary>Repository Index</summary>
+
 <details>
   <summary>flyingrobots</summary>
 
@@ -53,14 +66,6 @@ Humans and AI can then collaborate without either taking the other on faith, and
 
 Legend: _**NEW**_ / **recently updated** / ~~retired~~
 
-## Research
-
-Formalizing deterministic replay, provenance sovereignty, and observer-relative state over immutable causal history:
-* **AIΩN Foundations Series** (Papers I–VII)
-* **Observer Geometry Series** (Papers I–III)
-
-Published on Zenodo · [flyingrobots.dev](https://flyingrobots.dev)
-
----
+</details>
 
 *State is a cache. History is the truth. Tabs, not spaces.*
