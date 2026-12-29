@@ -1,21 +1,3 @@
-# History over state.
-
-Most software is built on mutable state, chiefly concerned with what is true now. But state isn't the fundamental primitive of computation. The transition between states is.
-
-Treat transitions as the fundamental primitive, and state becomes a projection of what happened. Record more than the diff: who caused it, under what authority, and why. Make the computational model executable and deterministic. Now you can replay what happened, inspect what made each step possible, and explore what could have happened instead.
-
-FlyingRobots is where I explore these foundations through independent research and open-source engineering. My work is grounded in three principles:
-
-- Transitions are fundamental. History is their immutable record, and state is a projection of that history.
-- Computation is explicitly authorized and bounded, and execution is deterministic within its ambit.
-- Every transition is witnessed and leaves machine-verifiable evidence.
-
-Computation should be honest and accountable. This matters more than ever as AI takes on real work. When actions are explicitly authorized, bounded, and witnessed through reproducible execution, their consequences can be independently verified.
-
-Humans and AI can then collaborate without either taking the other on faith, and without surrendering sovereignty or agency.
-
----
-
 ## What I'm Building
 
 | Layer | Project | What it does |
@@ -67,5 +49,3 @@ Published on Zenodo · [flyingrobots.dev](https://flyingrobots.dev)
 Legend: _**NEW**_ / **recently updated** / ~~retired~~
 
 </details>
-
-*State is a cache. History is the truth. Tabs, not spaces.*
